@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 90vh;
+    background-color: #1f2937;
+}
+.nav{
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.links {
+    display: flex;
+    gap: 80px;
+}
+.nav a{
+    color: white;
+    margin-right: 40px;
+    text-decoration: none;
+     font-weight: 500;
+}
+.nav a:hover {
+  color: cyan;
+}
+.nav h1{
+    color: white;
+    /* padding: 20px; */
+}
+.home{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80vh;
+}
+.home .heading{
+    color: white;
+    line-height: 40px;
+}
+ span{
+font-size: 30px;
+color: cyan;
+}
+.mis{
+    font-size: 30px;
+color: cyan;
+}
+p{
+    font-size: 20px;
+}
+button{
+    height: 40px;
+    width: 120px;
+    margin-left: 30px;
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: 300;
+    border-radius: 5px;
+    border: none;
+}
+.button button:hover{
+    background-color: gray;
+    color: white;
+}
+.heading{
+    line-height: 40px;
+    animation: slideleft 1.5s ease-out forwards;
+}
+@keyframes slideleft {
+  from {
+    transform: translateX(50px);   /* left se shuru */
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);        /* original position par */
+    opacity: 1;
+  }
+}
+.img{
+    width: 240px;
+    height: 300px;
+    background-image: url(IMG-20250727-WA0016.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    animation: slideRight 1.5s ease-out forwards;
+}
+@keyframes slideRight {
+  from {
+    transform: translateX(-200px);   /* left se shuru */
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);        /* original position par */
+    opacity: 1;
+  }
+}
+.about{
+    height: 80vh;
+}
+.about .headings{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    gap: 240px;
+}
+.img2{
+     width: 240px;
+    height: 300px;
+    background-image: url(IMG-20250727-WA0016.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+.headings p{
+    width: 580px;
+    height: 360px;
+    font-size: 15px;
+}
+.pera{
+    line-height: 40px;
+    width: 580px;
+    height: 360px;
+}
+.headings{
+    animation: slideleft 1.5s ease-out forwards;
+}
+.project{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    margin-top: 60px;
+    gap: 40px;
+    margin-right: 40px;
+}
+.pro1{
+    background-image: url(Screenshot_14-11-2025_51041_127.0.0.1.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 380px;
+    width: 350px;
+    border: 1px solid bisque;
+     animation: slideleft 1.5s ease-out forwards;
+}
+.pro2{
+    background-image: url(Screenshot_14-11-2025_51613_127.0.0.1.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 380px;
+    width: 350px;
+    border: 1px solid bisque;
+     animation: slideRight 1.5s ease-out forwards;
+}
+.pro3{
+    width: 430px;
+   line-height: 30px;
+   color: aliceblue;
+    
+}
+.pro3 p{
+    font-size: 20px;
+    line-height: 30px;
+    color: aliceblue;
+}
+.per{
+    margin-bottom: 40px;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+.contact-card {
+    width: 260px;
+    height: 320px;
+background: #fff;
+padding: 30px 40px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+text-align: center;
+animation: slideRight 1.5s ease-out forwards;
+
+}
+
+.h11 {
+margin-bottom: 10px;
+color: #333;
+margin-top: 60px;
+}
+
+.p11 {
+margin-bottom: 30px;
+color: #555;
+}
+
+a {
+text-decoration: none;
+color: #0a66c2; /* LinkedIn blue */
+font-weight: bold;
+}
+
+a {
+text-decoration: underline;
+}
+
+.contact-info {
+margin: 10px 0;
+font-size: 16px;
+}
+
+@media (max-width: 1024px){
+.nav{
+flex-direction: column;
+height: auto;
+gap: 10px;
+}
+.links{
+gap: 40px;
+flex-wrap: wrap;
+justify-content: center;
+}
+.home{
+flex-direction: column;
+height: auto;
+padding: 20px;
+}
+.about .headings{
+flex-direction: column;
+gap: 20px;
+height: auto;
+}
+.project{
+flex-direction: column;
+height: auto;
+gap: 30px;
+margin-right: 0;
+}
+}
+@media (max-width: 700px){
+body{
+font-size: 14px;
+}
+.nav a{
+font-size: 14px;
+margin-right: 20px;
+}
+.home .heading, .heading{
+font-size: 18px;
+text-align: center;
+}
+.img, .img2{
+width: 200px;
+height: 250px;
+}
+.headings p, .pera{
+width: 90%;
+height: auto;
+font-size: 14px;
+}
+.pro1, .pro2{
+width: 280px;
+height: 300px;
+}
+.pro3{
+width: 90%;
+text-align: center;
+}
+.contact-card{
+width: 220px;
+height: auto;
+padding: 20px;
+}
+}
+@media (max-width: 320px){
+body{
+font-size: 12px;
+}
+.nav a{
+font-size: 12px;
+margin-right: 10px;
+}
+.img, .img2{
+width: 150px;
+height: 200px;
+}
+.home .heading, .heading{
+font-size: 16px;
+}
+.headings p, .pera{
+width: 100%;
+font-size: 12px;
+}
+.pro1, .pro2{
+width: 220px;
+height: 250px;
+}
+.pro3{
+width: 100%;
+}
+.contact-card{
+width: 180px;
+padding: 15px;
+}
+}
